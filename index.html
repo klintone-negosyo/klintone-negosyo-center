@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://ohindafiyfhjveijuykv.supabase.co; worker-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>KlinTone Negosyo Center</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="sql-wasm.js"></script>
+<script defer src="exceljs.min.js"></script>
+<script defer src="tesseract.min.js"></script>
+<script defer src="ui.js"></script>
+</head>
+<body>
+<div id="login">
+<section class="login-card">
+<div class="brand"><img src="logo.jpg" alt=""><b>KlinTone Negosyo Center</b></div>
+<h1>Sign in</h1>
+<form id="signin">
+<label class="field">Email address<input id="email" type="email" autocomplete="username" required></label>
+<label class="field">Password<input id="password" type="password" autocomplete="current-password" required></label>
+<button type="submit" class="primary">Sign in</button>
+<p id="signin-status" role="status" aria-live="polite"></p>
+</form>
+</section>
+</div>
+<div id="root"></div>
+</body>
+</html>
+
+
