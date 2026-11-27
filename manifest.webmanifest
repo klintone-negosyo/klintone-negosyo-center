@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "KlinTone Negosyo Center",
+  "short_name": "KlinTone",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3f4",
+  "theme_color": "#a81820",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src":"klintone-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"klintone-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
